@@ -21,8 +21,6 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: jdx/mise-action@v5
-        with:
-          install_args: --locked
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
       - name: Install test browsers
